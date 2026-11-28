@@ -10,7 +10,7 @@ RSpec.describe "Hash Exercises" do
     end
 
     # remove the 'x' from the line below to unskip the test
-    xit "returns result with an array and hash" do
+    it "returns result with an array and hash" do
       favorite = create_favorite_hash(["orange", "green"], {lucky: 7})
       result = {color: ["orange", "green"], number: {lucky: 7}}
       expect(favorite).to eq(result)
@@ -18,34 +18,34 @@ RSpec.describe "Hash Exercises" do
   end
 
   describe "favorite color exercise" do
-    xit "returns a string" do
+    it "returns a string" do
       my_favorites = {color: "blue", number: 65}
       expect(favorite_color(my_favorites)).to eq("blue")
     end
 
-    xit "returns an array" do
+    it "returns an array" do
       my_favorites = {color: ["orange", "green"], number: {lucky: 7}}
       expect(favorite_color(my_favorites)).to eq(["orange", "green"])
     end
 
-    xit "returns nil when the key is not found" do
+    it "returns nil when the key is not found" do
       my_favorites = {number: 21, movie: "Avengers: Endgame"}
       expect(favorite_color(my_favorites)).to eq(nil)
     end
   end
 
   describe "favorite number exercise" do
-    xit "returns an integer" do
+    it "returns an integer" do
       my_favorites = {color: "blue", number: 65}
       expect(favorite_number(my_favorites)).to eq(65)
     end
 
-    xit "returns a hash" do
+    it "returns a hash" do
       my_favorites = {color: ["orange", "green"], number: {lucky: 7}}
       expect(favorite_number(my_favorites)).to eq({lucky: 7})
     end
 
-    xit "returns the default number when the key is not found" do
+    it "returns the default number when the key is not found" do
       my_favorites = {color: ["orange", "green"], movie: "Avengers: Endgame"}
       expect(favorite_number(my_favorites)).to eq(42)
     end
