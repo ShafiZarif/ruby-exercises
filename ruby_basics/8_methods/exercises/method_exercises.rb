@@ -19,6 +19,7 @@ end
 def common_sports(current_sports, favorite_sports)
   current_sports.intersection(favorite_sports)
 end
+
 # method name: #alphabetical_list
 # parameter: games (an array)
 # return value: games, alphabetically sorted and duplicates removed
