@@ -25,6 +25,10 @@ end
 # return value: games, alphabetically sorted and duplicates removed
 # hint: chain Array#uniq and Array#sort together
 
+def alphabetical_list(games)
+  games.uniq.sort
+end
+
 # method name: #lucky_number
 # parameter: number (an integer) with default value of 7
 # return value: a string "Today's lucky number is <number>"
